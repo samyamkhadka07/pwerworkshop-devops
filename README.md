@@ -1,11 +1,25 @@
-# pwerworkshop-devops
-first create ubuntu 
-then give the name of your docker repository
-then we update the ubuntu to the latest 
-then we commit the docker container
-then we check for docker images
-then we log in our docker hub using user name and password
-after that we use the command of docker image along with tag name
-after that we push the docker iamge 
-then we check for that docker image if pushed or not
+# Docker Workshop — Image Build and Push
 
+This repository records a basic Docker workflow practiced on Ubuntu. It is a learning checklist, not a packaged application or automated deployment pipeline.
+
+## Workflow
+1. Create or use an Ubuntu environment.
+2. Install and start Docker.
+3. Authenticate to Docker Hub.
+4. Build and tag an image from the intended Dockerfile.
+5. Inspect the local image list.
+6. Push the tagged image and verify it in Docker Hub.
+
+## Example commands
+Replace placeholders before running:
+
+```bash
+docker --version
+docker login
+docker build -t <dockerhub-username>/<image-name>:<tag> .
+docker images
+docker push <dockerhub-username>/<image-name>:<tag>
+docker pull <dockerhub-username>/<image-name>:<tag>
+```
+
+Run commands from the directory containing the intended Dockerfile. This repository currently documents the workflow; it does not contain a complete application or Dockerfile to build.
